@@ -182,6 +182,9 @@
 
 ! --- Palavras-chave Genericas ---
 @@||*cdn*^$important
+@@||*img*^$important
+@@||*imagem*^$important
+@@||*image*^$important
 @@||*sdk*^$important
 @@||*chatgpt*^$important
 @@||*ai*^$important
